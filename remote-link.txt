@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://bloom-stories-beaver-forever.trycloudflare.com/vnc.html
+URL       : https://seven-gpl-specialty-locations.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-11-30 01:50:15
+Created   : 2026-11-30 16:39:47
 =======================================================
